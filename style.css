@@ -80,3 +80,6 @@ nav{margin-left:auto}
 .flags button img{transform:scale(.89) translateY(1px)}
 @media(max-width:960px){nav{font-size:15px}}
 @media(max-width:420px){header{gap:6px}.brand{font-size:16px;gap:5px}.brand svg{width:39px;padding-right:5px}.language{width:36px}.flags img{width:25px}}
+.esin img{aspect-ratio:1.52;object-fit:cover}
+@media(min-width:851px){.index .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.index .grid h3{font-size:clamp(22px,2vw,30px)}}
+@media(min-width:851px) and (max-width:1120px){.index .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
