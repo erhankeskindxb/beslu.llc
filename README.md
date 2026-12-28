@@ -1,2 +1,3 @@
-# beslu.llc
-BES-LU LLC — English and Turkish website
+# BES-LU LLC
+
+English and Turkish website for BES-LU LLC.
