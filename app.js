@@ -1,6 +1,8 @@
 const tr=document.documentElement.lang==='tr';
-const language=document.querySelector('.language');
-language.href+=location.search+location.hash;
+const language=document.querySelector('a.language');
+function updateLanguageLink(){language.search=location.search;language.hash=location.hash;}
+updateLanguageLink();
+window.addEventListener('hashchange',updateLanguageLink);
 // International digits only. Leave empty for offline preview.
 const whatsapp = '971566928909';
 const menu = document.querySelector('#menu');
